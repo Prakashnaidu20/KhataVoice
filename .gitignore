@@ -1,0 +1,8 @@
+.env
+data/
+node_modules/
+*.sqlite*
+.env.*
+!.env.example
+*.zip
+coverage/
